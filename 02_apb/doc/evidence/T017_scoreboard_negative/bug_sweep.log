@@ -1,0 +1,267 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -lib work_run tb_top -voptargs="+acc" -coverage -sv_seed 1 "+UVM_TESTNAME=apb_sweep_test" -do "coverage save -onexit out/runs/apb_sweep_test_s1/cov.ucdb; run -all; quit -f" 
+# Start time: 18:34:42 on Nov 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_slave_reg(fast)
+# Loading work.apb_sva(fast)
+# Loading /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# coverage save -onexit out/runs/apb_sweep_test_s1/cov.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_sweep_test...
+# UVM_INFO apb_agent.sv(21) @ 0: uvm_test_top.env.agt [apb_agent] Agent configured as UVM_ACTIVE: creating sequencer and driver
+# UVM_INFO apb_test_chamber.sv(19) @ 0: uvm_test_top [apb_sweep_test] Testbench Topology:
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               apb_sweep_test              -     @471 
+#   env                      apb_env                     -     @478 
+#     agt                    apb_agent                   -     @485 
+#       ap                   uvm_analysis_port           -     @515 
+#       drv                  apb_driver                  -     @639 
+#         rsp_port           uvm_analysis_port           -     @654 
+#         seq_item_port      uvm_seq_item_pull_port      -     @646 
+#       mon                  apb_monitor                 -     @523 
+#         ap                 uvm_analysis_port           -     @664 
+#       sqr                  uvm_sequencer               -     @530 
+#         rsp_export         uvm_analysis_export         -     @537 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @631 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     cov                    apb_coverage                -     @499 
+#       analysis_imp         uvm_analysis_imp            -     @506 
+#     scb                    apb_scoreboard              -     @492 
+#       mon_fifo             uvm_tlm_analysis_fifo #(T)  -     @677 
+#         analysis_export    uvm_analysis_imp            -     @716 
+#         get_ap             uvm_analysis_port           -     @708 
+#         get_peek_export    uvm_get_peek_imp            -     @692 
+#         put_ap             uvm_analysis_port           -     @700 
+#         put_export         uvm_put_imp                 -     @684 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO apb_test_chamber.sv(77) @ 0: uvm_test_top [apb_sweep_test] Starting run_phase: executing apb_sweep_test...
+# UVM_INFO apb_driver.sv(81) @ 0: uvm_test_top.env.agt.drv [apb_driver] Starting driver run_phase...
+# UVM_INFO apb_sequence.sv(134) @ 0: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] Starting 10 sweep operations...
+# UVM_ERROR apb_scoreboard.sv(62) @ 345000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x02020202, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 375000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x02020202 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 395000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x03030303, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 415000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x03030303 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 435000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x04040404, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 455000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x04040404 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 475000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x05050505, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 495000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x05050505 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 515000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x06060606, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 525000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x06060606 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 545000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x07070707, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 565000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x07070707 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 585000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x08080808, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 595000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x08080808 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 955000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x0a0a0a0a, got 0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 965000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x0a0a0a0a | Actual=0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 985000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x0b0b0b0b | Actual=0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 985000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x0b0b0b0b, got 0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1005000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x0c0c0c0c, got 0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 1035000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x0c0c0c0c | Actual=0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 1055000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x0d0d0d0d | Actual=0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1055000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x0d0d0d0d, got 0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1075000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x0e0e0e0e, got 0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 1105000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x0e0e0e0e | Actual=0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1125000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x0f0f0f0f, got 0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 1135000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x0f0f0f0f | Actual=0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1155000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x10101010, got 0x09090909
+# UVM_ERROR apb_sequence.sv(149) @ 1165000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x10101010 | Actual=0x09090909
+# UVM_ERROR apb_scoreboard.sv(62) @ 1475000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x12121212, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1495000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x12121212 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1515000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x13131313, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1545000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x13131313 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1565000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x14141414, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1595000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x14141414 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1615000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x15151515, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1645000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x15151515 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1665000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x16161616, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1685000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x16161616 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1705000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x17171717, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1715000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x17171717 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 1735000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x18181818, got 0x11111111
+# UVM_ERROR apb_sequence.sv(149) @ 1745000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x18181818 | Actual=0x11111111
+# UVM_ERROR apb_scoreboard.sv(62) @ 2045000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x1a1a1a1a, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2055000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x1a1a1a1a | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2075000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x1b1b1b1b, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2085000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x1b1b1b1b | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2105000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x1c1c1c1c, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2115000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x1c1c1c1c | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2135000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x1d1d1d1d, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2155000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x1d1d1d1d | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2175000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x1e1e1e1e, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2185000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x1e1e1e1e | Actual=0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2205000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x1f1f1f1f | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2205000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x1f1f1f1f, got 0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2225000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x20202020, got 0x19191919
+# UVM_ERROR apb_sequence.sv(149) @ 2255000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x20202020 | Actual=0x19191919
+# UVM_ERROR apb_scoreboard.sv(62) @ 2565000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x22222222, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2585000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x22222222 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2605000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x23232323, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2625000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x23232323 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2645000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x24242424, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2665000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x24242424 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2685000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x25252525, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2715000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x25252525 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2735000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x26262626, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2745000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x26262626 | Actual=0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2765000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x27272727 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2765000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x27272727, got 0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 2785000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x28282828, got 0x21212121
+# UVM_ERROR apb_sequence.sv(149) @ 2815000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x28282828 | Actual=0x21212121
+# UVM_ERROR apb_scoreboard.sv(62) @ 3065000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x2a2a2a2a, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3085000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x2a2a2a2a | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3105000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x2b2b2b2b, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3125000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x2b2b2b2b | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3145000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x2c2c2c2c, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3175000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x2c2c2c2c | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3195000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x2d2d2d2d, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3225000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x2d2d2d2d | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3245000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x2e2e2e2e, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3265000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x2e2e2e2e | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3285000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x2f2f2f2f, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3295000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x2f2f2f2f | Actual=0x29292929
+# UVM_ERROR apb_scoreboard.sv(62) @ 3315000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x30303030, got 0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3325000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x30303030 | Actual=0x29292929
+# UVM_ERROR apb_sequence.sv(149) @ 3615000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x32323232 | Actual=0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3615000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x32323232, got 0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3635000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x33333333, got 0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3665000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x33333333 | Actual=0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3685000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x34343434, got 0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3705000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x34343434 | Actual=0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3725000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x35353535 | Actual=0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3725000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x35353535, got 0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3745000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x36363636, got 0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3765000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x36363636 | Actual=0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3785000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x37373737, got 0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3805000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x37373737 | Actual=0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 3825000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x38383838 | Actual=0x31313131
+# UVM_ERROR apb_scoreboard.sv(62) @ 3825000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x38383838, got 0x31313131
+# UVM_ERROR apb_sequence.sv(149) @ 4135000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x3a3a3a3a | Actual=0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4135000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x3a3a3a3a, got 0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4155000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x3b3b3b3b, got 0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4165000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x3b3b3b3b | Actual=0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4185000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x3c3c3c3c | Actual=0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4185000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x3c3c3c3c, got 0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4205000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x3d3d3d3d, got 0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4215000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x3d3d3d3d | Actual=0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4235000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x3e3e3e3e, got 0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4255000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x3e3e3e3e | Actual=0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4275000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x3f3f3f3f | Actual=0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4275000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x3f3f3f3f, got 0x39393939
+# UVM_ERROR apb_sequence.sv(149) @ 4295000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x40404040 | Actual=0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4295000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x40404040, got 0x39393939
+# UVM_ERROR apb_scoreboard.sv(62) @ 4675000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x42424242, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4695000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x42424242 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4715000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x43434343, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4725000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x43434343 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4745000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x44444444, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4775000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x44444444 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4795000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x45454545, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4805000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x45454545 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4825000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x46464646, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4855000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x46464646 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4875000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x47474747, got 0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4905000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x47474747 | Actual=0x41414141
+# UVM_ERROR apb_sequence.sv(149) @ 4925000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x48484848 | Actual=0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 4925000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x48484848, got 0x41414141
+# UVM_ERROR apb_scoreboard.sv(62) @ 5275000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x4a4a4a4a, got 0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5285000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x4a4a4a4a | Actual=0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5305000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x4b4b4b4b, got 0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5335000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x4b4b4b4b | Actual=0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5355000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x4c4c4c4c, got 0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5385000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x4c4c4c4c | Actual=0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5405000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x10: Expected 0x4d4d4d4d, got 0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5435000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000010 | Expected=0x4d4d4d4d | Actual=0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5455000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000014 | Expected=0x4e4e4e4e | Actual=0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5455000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0x4e4e4e4e, got 0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5475000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x4f4f4f4f, got 0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5505000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000018 | Expected=0x4f4f4f4f | Actual=0x49494949
+# UVM_ERROR apb_sequence.sv(149) @ 5525000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000001c | Expected=0x50505050 | Actual=0x49494949
+# UVM_ERROR apb_scoreboard.sv(62) @ 5525000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0x50505050, got 0x49494949
+# UVM_INFO apb_test_chamber.sv(85) @ 5525000: uvm_test_top [apb_sweep_test] Sweep sequence completed. Dropping objection...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 5525050: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO apb_scoreboard.sv(73) @ 5525050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(74) @ 5525050: uvm_test_top.env.scb [apb_scoreboard]               APB SCOREBOARD SUMMARY              
+# UVM_INFO apb_scoreboard.sv(75) @ 5525050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(76) @ 5525050: uvm_test_top.env.scb [apb_scoreboard]   Total Writes Processed : 80
+# UVM_INFO apb_scoreboard.sv(77) @ 5525050: uvm_test_top.env.scb [apb_scoreboard]   Total Reads Verified   : 80
+# UVM_INFO apb_scoreboard.sv(78) @ 5525050: uvm_test_top.env.scb [apb_scoreboard]   Data Matches           : 10
+# UVM_INFO apb_scoreboard.sv(79) @ 5525050: uvm_test_top.env.scb [apb_scoreboard]   Data Mismatches        : 70
+# UVM_INFO apb_scoreboard.sv(80) @ 5525050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_ERROR apb_scoreboard.sv(83) @ 5525050: uvm_test_top.env.scb [apb_scoreboard] SCOREBOARD CHECK FAILED: 70 mismatches detected!
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   19
+# UVM_WARNING :    0
+# UVM_ERROR :  141
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCB_MISMATCH]    70
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [apb_agent]     1
+# [apb_driver]     1
+# [apb_scoreboard]     9
+# [apb_sweep_seq]    71
+# [apb_sweep_test]     3
+# ** Note: $finish    : /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 5525050 ps  Iteration: 53  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 18:34:48 on Nov 28,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0

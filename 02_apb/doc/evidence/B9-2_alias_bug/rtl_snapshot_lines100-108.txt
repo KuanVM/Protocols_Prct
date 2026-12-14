@@ -1,0 +1,13 @@
+# Snapshot of rtl/apb_slave_reg.sv lines 100-108 at 2026-11-30 16:57
+# State at snapshot time: the ifdef block is inside /* ... */ and is NOT active.
+# Proof that the bug is detected: bug_write_on_err.log (run at 16:55, when the block was active).
+
+     1	    end else if ((apb_write_en && !invalid_addr && PREADY)) begin
+     2	      
+     3	    /*
+     4	      `ifdef BUG_WRITE_ON_ERR
+     5	    end else if ((apb_write_en && PREADY)) begin   // BUG: ghi cả khi địa chỉ lỗi
+     6	    `else
+     7	    end else if ((apb_write_en && !invalid_addr && PREADY)) begin
+     8	    `endif
+     9	    */

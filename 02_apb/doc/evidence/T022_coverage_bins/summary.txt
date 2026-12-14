@@ -1,0 +1,53 @@
+
+TEST                     SEED   RESULT
+----                     ----   ------
+apb_sanity_test          1      PASS
+apb_sanity_test          2      PASS
+apb_sanity_test          3      PASS
+apb_sanity_test          4      PASS
+apb_sanity_test          5      PASS
+apb_sweep_test           1      PASS
+apb_sweep_test           2      PASS
+apb_sweep_test           3      PASS
+apb_sweep_test           4      PASS
+apb_sweep_test           5      PASS
+apb_rand_test            1      PASS
+apb_rand_test            2      PASS
+apb_rand_test            3      PASS
+apb_rand_test            4      PASS
+apb_rand_test            5      PASS
+apb_err_test             1      PASS
+apb_err_test             2      PASS
+apb_err_test             3      PASS
+apb_err_test             4      PASS
+apb_err_test             5      PASS
+apb_boundary_test        1      PASS
+apb_boundary_test        2      PASS
+apb_boundary_test        3      PASS
+apb_boundary_test        4      PASS
+apb_boundary_test        5      PASS
+
+Total: 25 runs, 25 PASS, 0 FAIL
+
+== Coverage summary (merged) ==
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 23:34:01 on Dec 02,2026
+vcover report -summary out/regress/merged.ucdb 
+Coverage Report Totals BY INSTANCES: Number of Instances 7
+
+    Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+    ----------------              ----      ----    ------    ------  --------
+    Assertions                      12        11         1         1    91.66%
+    Branches                         5         5         0         1   100.00%
+    Conditions                       5         4         1         1    80.00%
+    Covergroups                      1        na        na         1   100.00%
+        Coverpoints/Crosses          9        na        na         1        na
+            Covergroup Bins         45        45         0         1   100.00%
+    Directives                       3         3         0         1   100.00%
+    Expressions                     11        11         0         1   100.00%
+    Statements                      14        14         0         1   100.00%
+    Toggles                        224       171        53         1    76.33%
+Total coverage (filtered view): 93.50%
+
+End time: 23:34:01 on Dec 02,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

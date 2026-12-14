@@ -1,0 +1,26 @@
+== UVM report counts ==
+# UVM_INFO :   19
+# UVM_WARNING :    0
+# UVM_ERROR :  141
+# UVM_FATAL :    0
+
+== Scoreboard summary ==
+Total Writes Processed : 80
+Total Reads Verified   : 80
+Data Matches           : 10
+Data Mismatches        : 70
+SCOREBOARD CHECK FAILED: 70 mismatches detected!
+
+== SVA failures (assertion: count) ==
+none
+
+== First 5 errors ==
+# UVM_ERROR apb_scoreboard.sv(62) @ 345000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x02020202, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 375000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000004 | Expected=0x02020202 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 395000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x03030303, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 415000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x00000008 | Expected=0x03030303 | Actual=0x01010101
+# UVM_ERROR apb_scoreboard.sv(62) @ 435000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0x04040404, got 0x01010101
+# UVM_ERROR apb_sequence.sv(149) @ 455000: uvm_test_top.env.agt.sqr@@seq [apb_sweep_seq] MISMATCH at addr=0x0000000c | Expected=0x04040404 | Actual=0x01010101
+
+== End of simulation ==
+#    Time: 5525050 ps  Iteration: 53  Instance: /tb_top

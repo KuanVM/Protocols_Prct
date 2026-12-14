@@ -1,0 +1,126 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -lib work_run tb_top -voptargs="+acc" -coverage -sv_seed 1 "+UVM_TESTNAME=apb_addr_walk_test" -do "coverage save -onexit out/runs/apb_addr_walk_test_s1/cov.ucdb; run -all; quit -f" 
+# Start time: 16:59:31 on Dec 08,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_slave_reg(fast)
+# Loading work.apb_sva(fast)
+# Loading /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# coverage save -onexit out/runs/apb_addr_walk_test_s1/cov.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_addr_walk_test...
+# UVM_INFO apb_agent.sv(23) @ 0: uvm_test_top.env.agt [apb_agent] Agent configured as UVM_ACTIVE: creating sequencer and driver
+# UVM_INFO apb_test_chamber.sv(19) @ 0: uvm_test_top [apb_addr_walk_test] Testbench Topology:
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               apb_addr_walk_test          -     @471 
+#   env                      apb_env                     -     @480 
+#     agt                    apb_agent                   -     @487 
+#       ap                   uvm_analysis_port           -     @517 
+#       drv                  apb_driver                  -     @649 
+#         rsp_port           uvm_analysis_port           -     @664 
+#         seq_item_port      uvm_seq_item_pull_port      -     @656 
+#       mon                  apb_monitor                 -     @525 
+#         ap                 uvm_analysis_port           -     @674 
+#         rst_ap             uvm_analysis_port           -     @682 
+#       rst_ap               uvm_analysis_port           -     @532 
+#       sqr                  uvm_sequencer               -     @540 
+#         rsp_export         uvm_analysis_export         -     @547 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @641 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     cov                    apb_coverage                -     @501 
+#       analysis_imp         uvm_analysis_imp            -     @508 
+#     scb                    apb_scoreboard              -     @494 
+#       mon_fifo             uvm_tlm_analysis_fifo #(T)  -     @695 
+#         analysis_export    uvm_analysis_imp            -     @734 
+#         get_ap             uvm_analysis_port           -     @726 
+#         get_peek_export    uvm_get_peek_imp            -     @710 
+#         put_ap             uvm_analysis_port           -     @718 
+#         put_export         uvm_put_imp                 -     @702 
+#       rst_export           uvm_analysis_imp_rst        -     @742 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO apb_test_chamber.sv(258) @ 0: uvm_test_top [apb_addr_walk_test] Walking-one out-of-range addresses, bits 5..31
+# UVM_INFO apb_driver.sv(83) @ 0: uvm_test_top.env.agt.drv [apb_driver] Starting driver run_phase...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2865050: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO apb_scoreboard.sv(86) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(87) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]               APB SCOREBOARD SUMMARY              
+# UVM_INFO apb_scoreboard.sv(88) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(89) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Total Writes Processed : 1
+# UVM_INFO apb_scoreboard.sv(90) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Total Reads Verified   : 27
+# UVM_INFO apb_scoreboard.sv(91) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Data Matches           : 27
+# UVM_INFO apb_scoreboard.sv(92) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Data Mismatches        : 0
+# UVM_INFO apb_scoreboard.sv(93) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(98) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] SCOREBOARD CHECK PASSED: Zero mismatches detected.
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   18
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [apb_addr_walk_test]     2
+# [apb_agent]     1
+# [apb_driver]     1
+# [apb_scoreboard]     9
+# ** Note: $finish    : /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 2865050 ps  Iteration: 53  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 16:59:38 on Dec 08,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0
