@@ -1,0 +1,14 @@
+Bug injection report: apb_slave_reg (2026-12-08, seeds: 1 2 3 4 5)
+A run FAILS if UVM_ERROR/UVM_FATAL > 0, any '** Error' (SVA), no scoreboard PASS, or 0 reads verified.
+FIRST_ERR = earliest error time (ns) over the failing seeds.
+
+=== BUG_PARTIAL_DECODE ===
+  TEST                     FAILED           FIRST_ERR  CHECKS FIRED
+  apb_sanity_test          0/5 seeds                   
+  apb_sweep_test           0/5 seeds                   
+  apb_rand_test            0/5 seeds                   
+  apb_err_test             0/5 seeds                   
+  apb_boundary_test        0/5 seeds                   
+  apb_reset_test           0/5 seeds                   
+  => NOT DETECTED (testbench hole)
+

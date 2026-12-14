@@ -1,0 +1,76 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 17:08:06 on Nov 30,2026
+vcover report -details -assert -directive out/regress/merged.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/dut/sva_inst
+=== Design Unit: work.apb_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      12        11         1    91.66%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/dut/sva_inst/a_R1
+                     apb_sva.sv(14)                     0         20
+/tb_top/dut/sva_inst/a_R2
+                     apb_sva.sv(21)                     0         20
+/tb_top/dut/sva_inst/a_R3
+                     apb_sva.sv(28)                     0         20
+/tb_top/dut/sva_inst/a_R4
+                     apb_sva.sv(35)                     0          0
+/tb_top/dut/sva_inst/a_R5
+                     apb_sva.sv(42)                     0         20
+/tb_top/dut/sva_inst/a_R6
+                     apb_sva.sv(49)                     0         20
+/tb_top/dut/sva_inst/a_R7
+                     apb_sva.sv(56)                     0         20
+/tb_top/dut/sva_inst/a_R8
+                     apb_sva.sv(63)                     0         20
+/tb_top/dut/sva_inst/a_R9
+                     apb_sva.sv(71)                     0         20
+/tb_top/dut/sva_inst/a_R10
+                     apb_sva.sv(78)                     0         20
+/tb_top/dut/sva_inst/a_R11
+                     apb_sva.sv(85)                     0         20
+/tb_top/dut/sva_inst/a_R12
+                     apb_sva.sv(92)                     0         20
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_top/dut/sva_inst/a_R1
+                     apb_sva.sv(14)                     0         20
+/tb_top/dut/sva_inst/a_R2
+                     apb_sva.sv(21)                     0         20
+/tb_top/dut/sva_inst/a_R3
+                     apb_sva.sv(28)                     0         20
+/tb_top/dut/sva_inst/a_R4
+                     apb_sva.sv(35)                     0          0
+/tb_top/dut/sva_inst/a_R5
+                     apb_sva.sv(42)                     0         20
+/tb_top/dut/sva_inst/a_R6
+                     apb_sva.sv(49)                     0         20
+/tb_top/dut/sva_inst/a_R7
+                     apb_sva.sv(56)                     0         20
+/tb_top/dut/sva_inst/a_R8
+                     apb_sva.sv(63)                     0         20
+/tb_top/dut/sva_inst/a_R9
+                     apb_sva.sv(71)                     0         20
+/tb_top/dut/sva_inst/a_R10
+                     apb_sva.sv(78)                     0         20
+/tb_top/dut/sva_inst/a_R11
+                     apb_sva.sv(85)                     0         20
+/tb_top/dut/sva_inst/a_R12
+                     apb_sva.sv(92)                     0         20
+
+Total Coverage By Instance (filtered view): 91.66%
+
+End time: 17:08:06 on Nov 30,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

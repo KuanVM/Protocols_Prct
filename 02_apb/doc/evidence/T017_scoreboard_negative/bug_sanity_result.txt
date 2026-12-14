@@ -1,0 +1,26 @@
+== UVM report counts ==
+# UVM_INFO :   19
+# UVM_WARNING :    0
+# UVM_ERROR :   25
+# UVM_FATAL :    0
+
+== Scoreboard summary ==
+Total Writes Processed : 15
+Total Reads Verified   : 15
+Data Matches           : 3
+Data Mismatches        : 12
+SCOREBOARD CHECK FAILED: 12 mismatches detected!
+
+== SVA failures (assertion: count) ==
+none
+
+== First 5 errors ==
+# UVM_ERROR apb_scoreboard.sv(62) @ 105000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0xdef1cc9e, got 0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 115000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0xdef1cc9e | Actual=0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 165000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000008 | Expected=0x101e1f97 | Actual=0x00000000
+# UVM_ERROR apb_scoreboard.sv(62) @ 165000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x101e1f97, got 0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 285000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0x08d134af | Actual=0xd6d774a8
+# UVM_ERROR apb_scoreboard.sv(62) @ 285000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x08d134af, got 0xd6d774a8
+
+== End of simulation ==
+#    Time: 1105050 ps  Iteration: 53  Instance: /tb_top

@@ -1,0 +1,22 @@
+== UVM report counts ==
+# UVM_INFO :   20
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+
+== Scoreboard summary ==
+Total Writes Processed : 15
+Total Reads Verified   : 15
+Data Matches           : 15
+Data Mismatches        : 0
+SCOREBOARD CHECK PASSED: Zero mismatches detected.
+
+== SVA failures (assertion: count) ==
+a_R2: 1
+
+== First 5 errors ==
+# ** Error: FAILED: Before PENABLE = 1, pre-phase must be SETUP
+#    Time: 55 ns Started: 55 ns  Scope: tb_top.dut.sva_inst.a_R2 File: apb_sva.sv Line: 22
+
+== End of simulation ==
+#    Time: 1095050 ps  Iteration: 53  Instance: /tb_top

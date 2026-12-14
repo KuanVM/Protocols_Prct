@@ -1,0 +1,151 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -lib work_run tb_top -voptargs="+acc" -coverage -sv_seed 1 "+UVM_TESTNAME=apb_sanity_test" -do "coverage save -onexit out/runs/apb_sanity_test_s1/cov.ucdb; run -all; quit -f" 
+# Start time: 18:34:32 on Nov 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_slave_reg(fast)
+# Loading work.apb_sva(fast)
+# Loading /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# coverage save -onexit out/runs/apb_sanity_test_s1/cov.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_sanity_test...
+# UVM_INFO apb_agent.sv(21) @ 0: uvm_test_top.env.agt [apb_agent] Agent configured as UVM_ACTIVE: creating sequencer and driver
+# UVM_INFO apb_test_chamber.sv(19) @ 0: uvm_test_top [apb_sanity_test] Testbench Topology:
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               apb_sanity_test             -     @471 
+#   env                      apb_env                     -     @478 
+#     agt                    apb_agent                   -     @485 
+#       ap                   uvm_analysis_port           -     @515 
+#       drv                  apb_driver                  -     @639 
+#         rsp_port           uvm_analysis_port           -     @654 
+#         seq_item_port      uvm_seq_item_pull_port      -     @646 
+#       mon                  apb_monitor                 -     @523 
+#         ap                 uvm_analysis_port           -     @664 
+#       sqr                  uvm_sequencer               -     @530 
+#         rsp_export         uvm_analysis_export         -     @537 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @631 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     cov                    apb_coverage                -     @499 
+#       analysis_imp         uvm_analysis_imp            -     @506 
+#     scb                    apb_scoreboard              -     @492 
+#       mon_fifo             uvm_tlm_analysis_fifo #(T)  -     @677 
+#         analysis_export    uvm_analysis_imp            -     @716 
+#         get_ap             uvm_analysis_port           -     @708 
+#         get_peek_export    uvm_get_peek_imp            -     @692 
+#         put_ap             uvm_analysis_port           -     @700 
+#         put_export         uvm_put_imp                 -     @684 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO apb_test_chamber.sv(54) @ 0: uvm_test_top [apb_sanity_test] Starting run_phase: executing apb_sanity_test...
+# UVM_INFO apb_driver.sv(81) @ 0: uvm_test_top.env.agt.drv [apb_driver] Starting driver run_phase...
+# UVM_INFO apb_sequence.sv(86) @ 0: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] Starting 15 sequential Write-Read operations...
+# UVM_ERROR apb_scoreboard.sv(62) @ 105000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0xdef1cc9e, got 0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 115000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0xdef1cc9e | Actual=0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 165000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000008 | Expected=0x101e1f97 | Actual=0x00000000
+# UVM_ERROR apb_scoreboard.sv(62) @ 165000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x08: Expected 0x101e1f97, got 0x00000000
+# UVM_ERROR apb_sequence.sv(98) @ 285000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0x08d134af | Actual=0xd6d774a8
+# UVM_ERROR apb_scoreboard.sv(62) @ 285000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x08d134af, got 0xd6d774a8
+# UVM_ERROR apb_scoreboard.sv(62) @ 345000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x3772ea10, got 0xd6d774a8
+# UVM_ERROR apb_sequence.sv(98) @ 375000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000004 | Expected=0x3772ea10 | Actual=0xd6d774a8
+# UVM_ERROR apb_scoreboard.sv(62) @ 435000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x14: Expected 0xdd8e55e5, got 0xd6d774a8
+# UVM_ERROR apb_sequence.sv(98) @ 455000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000014 | Expected=0xdd8e55e5 | Actual=0xd6d774a8
+# UVM_ERROR apb_scoreboard.sv(62) @ 585000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0xda67bf3c, got 0xc120c731
+# UVM_ERROR apb_sequence.sv(98) @ 595000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000004 | Expected=0xda67bf3c | Actual=0xc120c731
+# UVM_ERROR apb_scoreboard.sv(62) @ 665000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x0c: Expected 0xdefbb4fc, got 0xc120c731
+# UVM_ERROR apb_sequence.sv(98) @ 675000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x0000000c | Expected=0xdefbb4fc | Actual=0xc120c731
+# UVM_ERROR apb_scoreboard.sv(62) @ 715000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0x83062cb8, got 0xc120c731
+# UVM_ERROR apb_sequence.sv(98) @ 735000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0x83062cb8 | Actual=0xc120c731
+# UVM_ERROR apb_scoreboard.sv(62) @ 795000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x1c: Expected 0xf56648ce, got 0xc120c731
+# UVM_ERROR apb_sequence.sv(98) @ 805000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x0000001c | Expected=0xf56648ce | Actual=0xc120c731
+# UVM_ERROR apb_scoreboard.sv(62) @ 955000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0xc269ed04, got 0x01b11ed3
+# UVM_ERROR apb_sequence.sv(98) @ 965000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000004 | Expected=0xc269ed04 | Actual=0x01b11ed3
+# UVM_ERROR apb_scoreboard.sv(62) @ 1005000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x04: Expected 0x3adb05d0, got 0x01b11ed3
+# UVM_ERROR apb_sequence.sv(98) @ 1035000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000004 | Expected=0x3adb05d0 | Actual=0x01b11ed3
+# UVM_ERROR apb_scoreboard.sv(62) @ 1075000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x18: Expected 0xb20f5034, got 0x01b11ed3
+# UVM_ERROR apb_sequence.sv(98) @ 1105000: uvm_test_top.env.agt.sqr@@seq [apb_wr_rd_seq] MISMATCH at addrs=0x00000018 | Expected=0xb20f5034 | Actual=0x01b11ed3
+# UVM_INFO apb_test_chamber.sv(62) @ 1105000: uvm_test_top [apb_sanity_test] Wr_rd sequence completed. Dropping objection...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1105050: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO apb_scoreboard.sv(73) @ 1105050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(74) @ 1105050: uvm_test_top.env.scb [apb_scoreboard]               APB SCOREBOARD SUMMARY              
+# UVM_INFO apb_scoreboard.sv(75) @ 1105050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(76) @ 1105050: uvm_test_top.env.scb [apb_scoreboard]   Total Writes Processed : 15
+# UVM_INFO apb_scoreboard.sv(77) @ 1105050: uvm_test_top.env.scb [apb_scoreboard]   Total Reads Verified   : 15
+# UVM_INFO apb_scoreboard.sv(78) @ 1105050: uvm_test_top.env.scb [apb_scoreboard]   Data Matches           : 3
+# UVM_INFO apb_scoreboard.sv(79) @ 1105050: uvm_test_top.env.scb [apb_scoreboard]   Data Mismatches        : 12
+# UVM_INFO apb_scoreboard.sv(80) @ 1105050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_ERROR apb_scoreboard.sv(83) @ 1105050: uvm_test_top.env.scb [apb_scoreboard] SCOREBOARD CHECK FAILED: 12 mismatches detected!
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   19
+# UVM_WARNING :    0
+# UVM_ERROR :   25
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCB_MISMATCH]    12
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [apb_agent]     1
+# [apb_driver]     1
+# [apb_sanity_test]     3
+# [apb_scoreboard]     9
+# [apb_wr_rd_seq]    13
+# ** Note: $finish    : /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1105050 ps  Iteration: 53  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 18:34:39 on Nov 28,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0

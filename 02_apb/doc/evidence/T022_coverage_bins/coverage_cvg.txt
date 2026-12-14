@@ -1,0 +1,295 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 23:34:01 on Dec 02,2026
+vcover report -details -cvg out/regress/merged.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /apb_pkg
+=== Design Unit: work.apb_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          9        na        na        na
+            Covergroup Bins         45        45         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /apb_pkg/apb_coverage/apb_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    45         45          -                      
+    missing/total bins:                                     0         45          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_dir                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_wdata                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_dir_transition                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_gap                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_wr_rd_same                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_dir_addr                                 100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_addr_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance apb_cg                           100.00%        100          -    Covered              
+    covered/total bins:                                    45         45          -                      
+    missing/total bins:                                     0         45          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_dir                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write                                        1130          1          -    Covered              
+        bin read                                         1132          1          -    Covered              
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin valid_regs[0]                                 289          1          -    Covered              
+        bin valid_regs[4]                                 295          1          -    Covered              
+        bin valid_regs[8]                                 268          1          -    Covered              
+        bin valid_regs[12]                                274          1          -    Covered              
+        bin valid_regs[16]                                261          1          -    Covered              
+        bin valid_regs[20]                                253          1          -    Covered              
+        bin valid_regs[24]                                298          1          -    Covered              
+        bin valid_regs[28]                                284          1          -    Covered              
+        bin unaligned                                      20          1          -    Covered              
+        bin out_of_range                                   20          1          -    Covered              
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_error                                     2222          1          -    Covered              
+        bin error                                          40          1          -    Covered              
+    Coverpoint cp_wdata                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin min_value                                       5          1          -    Covered              
+        bin max_value                                       5          1          -    Covered              
+        bin others                                       1120          1          -    Covered              
+    Coverpoint cp_dir_transition                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin read_2_read                                   721          1          -    Covered              
+        bin write_2_read                                  407          1          -    Covered              
+        bin read_2_write                                  388          1          -    Covered              
+        bin write_2_write                                 721          1          -    Covered              
+    Coverpoint cp_gap                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin back_to_back                                  534          1          -    Covered              
+        bin one_idle                                      557          1          -    Covered              
+        bin multi_idle                                   1171          1          -    Covered              
+    Coverpoint cp_wr_rd_same                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wr_then_rd                                    116          1          -    Covered              
+    Cross cx_dir_addr                                 100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <read,valid_regs[28]>                     136          1          -    Covered              
+            bin <read,valid_regs[12]>                     144          1          -    Covered              
+            bin <read,valid_regs[20]>                     119          1          -    Covered              
+            bin <read,valid_regs[24]>                     150          1          -    Covered              
+            bin <read,valid_regs[8]>                      142          1          -    Covered              
+            bin <read,valid_regs[16]>                     135          1          -    Covered              
+            bin <write,valid_regs[28]>                    148          1          -    Covered              
+            bin <write,valid_regs[12]>                    130          1          -    Covered              
+            bin <write,valid_regs[20]>                    134          1          -    Covered              
+            bin <write,valid_regs[8]>                     126          1          -    Covered              
+            bin <read,valid_regs[0]>                      148          1          -    Covered              
+            bin <write,valid_regs[24]>                    148          1          -    Covered              
+            bin <write,valid_regs[16]>                    126          1          -    Covered              
+            bin <write,valid_regs[0]>                     141          1          -    Covered              
+            bin <read,valid_regs[4]>                      138          1          -    Covered              
+            bin <write,valid_regs[4]>                     157          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin not_valid                           40                     -    Occurred             
+    Cross cx_addr_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <error,out_of_range,read>                  10          1          -    Covered              
+            bin <error,out_of_range,write>                 10          1          -    Covered              
+            bin <error,unaligned,read>                     10          1          -    Covered              
+            bin <error,unaligned,write>                    10          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ig_noerr                          2222                     -    Occurred             
+            ignore_bin ig_valid                          2222                     -    Occurred             
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /apb_pkg/apb_coverage/apb_cg                    100.00%        100          -    Covered              
+    covered/total bins:                                    45         45          -                      
+    missing/total bins:                                     0         45          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_dir                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_wdata                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_dir_transition                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_gap                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_wr_rd_same                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_dir_addr                                 100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cx_addr_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance apb_cg                           100.00%        100          -    Covered              
+    covered/total bins:                                    45         45          -                      
+    missing/total bins:                                     0         45          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_dir                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write                                        1130          1          -    Covered              
+        bin read                                         1132          1          -    Covered              
+    Coverpoint cp_addr                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin valid_regs[0]                                 289          1          -    Covered              
+        bin valid_regs[4]                                 295          1          -    Covered              
+        bin valid_regs[8]                                 268          1          -    Covered              
+        bin valid_regs[12]                                274          1          -    Covered              
+        bin valid_regs[16]                                261          1          -    Covered              
+        bin valid_regs[20]                                253          1          -    Covered              
+        bin valid_regs[24]                                298          1          -    Covered              
+        bin valid_regs[28]                                284          1          -    Covered              
+        bin unaligned                                      20          1          -    Covered              
+        bin out_of_range                                   20          1          -    Covered              
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_error                                     2222          1          -    Covered              
+        bin error                                          40          1          -    Covered              
+    Coverpoint cp_wdata                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin min_value                                       5          1          -    Covered              
+        bin max_value                                       5          1          -    Covered              
+        bin others                                       1120          1          -    Covered              
+    Coverpoint cp_dir_transition                      100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin read_2_read                                   721          1          -    Covered              
+        bin write_2_read                                  407          1          -    Covered              
+        bin read_2_write                                  388          1          -    Covered              
+        bin write_2_write                                 721          1          -    Covered              
+    Coverpoint cp_gap                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin back_to_back                                  534          1          -    Covered              
+        bin one_idle                                      557          1          -    Covered              
+        bin multi_idle                                   1171          1          -    Covered              
+    Coverpoint cp_wr_rd_same                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin wr_then_rd                                    116          1          -    Covered              
+    Cross cx_dir_addr                                 100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <read,valid_regs[28]>                     136          1          -    Covered              
+            bin <read,valid_regs[12]>                     144          1          -    Covered              
+            bin <read,valid_regs[20]>                     119          1          -    Covered              
+            bin <read,valid_regs[24]>                     150          1          -    Covered              
+            bin <read,valid_regs[8]>                      142          1          -    Covered              
+            bin <read,valid_regs[16]>                     135          1          -    Covered              
+            bin <write,valid_regs[28]>                    148          1          -    Covered              
+            bin <write,valid_regs[12]>                    130          1          -    Covered              
+            bin <write,valid_regs[20]>                    134          1          -    Covered              
+            bin <write,valid_regs[8]>                     126          1          -    Covered              
+            bin <read,valid_regs[0]>                      148          1          -    Covered              
+            bin <write,valid_regs[24]>                    148          1          -    Covered              
+            bin <write,valid_regs[16]>                    126          1          -    Covered              
+            bin <write,valid_regs[0]>                     141          1          -    Covered              
+            bin <read,valid_regs[4]>                      138          1          -    Covered              
+            bin <write,valid_regs[4]>                     157          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin not_valid                           40                     -    Occurred             
+    Cross cx_addr_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <error,out_of_range,read>                  10          1          -    Covered              
+            bin <error,out_of_range,write>                 10          1          -    Covered              
+            bin <error,unaligned,read>                     10          1          -    Covered              
+            bin <error,unaligned,write>                    10          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ig_noerr                          2222                     -    Occurred             
+            ignore_bin ig_valid                          2222                     -    Occurred             
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+
+End time: 23:34:02 on Dec 02,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

@@ -1,0 +1,244 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -lib work_run tb_top -voptargs="+acc" -coverage -sv_seed 1 "+UVM_TESTNAME=apb_addr_walk_test" -do "coverage save -onexit out/runs/apb_addr_walk_test_s1_BUG_PARTIAL_DECODE/cov.ucdb; run -all; quit -f" 
+# Start time: 17:00:26 on Dec 08,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_slave_reg(fast)
+# Loading work.apb_sva(fast)
+# Loading /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# coverage save -onexit out/runs/apb_addr_walk_test_s1_BUG_PARTIAL_DECODE/cov.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_addr_walk_test...
+# UVM_INFO apb_agent.sv(23) @ 0: uvm_test_top.env.agt [apb_agent] Agent configured as UVM_ACTIVE: creating sequencer and driver
+# UVM_INFO apb_test_chamber.sv(19) @ 0: uvm_test_top [apb_addr_walk_test] Testbench Topology:
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               apb_addr_walk_test          -     @471 
+#   env                      apb_env                     -     @480 
+#     agt                    apb_agent                   -     @487 
+#       ap                   uvm_analysis_port           -     @517 
+#       drv                  apb_driver                  -     @649 
+#         rsp_port           uvm_analysis_port           -     @664 
+#         seq_item_port      uvm_seq_item_pull_port      -     @656 
+#       mon                  apb_monitor                 -     @525 
+#         ap                 uvm_analysis_port           -     @674 
+#         rst_ap             uvm_analysis_port           -     @682 
+#       rst_ap               uvm_analysis_port           -     @532 
+#       sqr                  uvm_sequencer               -     @540 
+#         rsp_export         uvm_analysis_export         -     @547 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @641 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     cov                    apb_coverage                -     @501 
+#       analysis_imp         uvm_analysis_imp            -     @508 
+#     scb                    apb_scoreboard              -     @494 
+#       mon_fifo             uvm_tlm_analysis_fifo #(T)  -     @695 
+#         analysis_export    uvm_analysis_imp            -     @734 
+#         get_ap             uvm_analysis_port           -     @726 
+#         get_peek_export    uvm_get_peek_imp            -     @710 
+#         put_ap             uvm_analysis_port           -     @718 
+#         put_export         uvm_put_imp                 -     @702 
+#       rst_export           uvm_analysis_imp_rst        -     @742 
+# ------------------------------------------------------------------
+# 
+# UVM_INFO apb_test_chamber.sv(258) @ 0: uvm_test_top [apb_addr_walk_test] Walking-one out-of-range addresses, bits 5..31
+# UVM_INFO apb_driver.sv(83) @ 0: uvm_test_top.env.agt.drv [apb_driver] Starting driver run_phase...
+# UVM_ERROR apb_scoreboard.sv(51) @ 515000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x200: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 545000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x200: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 565000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 9: read 0x00000200 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 585000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 595000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 9: write to 0x00000200 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 615000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x400: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 665000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x400: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 675000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 10: read 0x00000400 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_sequence.sv(381) @ 695000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 10: write to 0x00000400 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(75) @ 695000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_scoreboard.sv(51) @ 715000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x800: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 755000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x800: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 775000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 11: read 0x00000800 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 795000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 805000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 11: write to 0x00000800 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 825000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x1000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 865000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x1000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 895000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 12: read 0x00001000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 915000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 935000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 12: write to 0x00001000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 955000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x2000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 985000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 13: read 0x00002000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(51) @ 985000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x2000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1005000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1035000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 13: write to 0x00002000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1055000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x4000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1075000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x4000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1105000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 14: read 0x00004000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1125000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1135000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 14: write to 0x00004000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1155000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x8000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1185000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x8000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1195000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 15: read 0x00008000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_sequence.sv(381) @ 1215000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 15: write to 0x00008000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(75) @ 1215000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_scoreboard.sv(51) @ 1235000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x10000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1255000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x10000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1285000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 16: read 0x00010000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1305000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1325000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 16: write to 0x00010000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1345000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x20000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1395000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x20000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1405000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 17: read 0x00020000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1425000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1435000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 17: write to 0x00020000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1455000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x40000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1475000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x40000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1495000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 18: read 0x00040000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1515000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1545000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 18: write to 0x00040000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1565000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x80000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1615000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x80000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1645000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 19: read 0x00080000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1665000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1685000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 19: write to 0x00080000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1705000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x100000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1735000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x100000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1745000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 20: read 0x00100000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1765000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1775000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 20: write to 0x00100000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1795000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x200000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1825000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x200000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1835000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 21: read 0x00200000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 1855000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 1875000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 21: write to 0x00200000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 1895000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x400000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 1935000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x400000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 1955000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 22: read 0x00400000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_sequence.sv(381) @ 1975000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 22: write to 0x00400000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(75) @ 1975000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_scoreboard.sv(51) @ 1995000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x800000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2025000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 23: read 0x00800000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2025000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x800000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2045000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2055000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 23: write to 0x00800000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2075000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x1000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2105000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x1000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2115000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 24: read 0x01000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2135000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2155000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 24: write to 0x01000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2175000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x2000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2205000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 25: read 0x02000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2205000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x2000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2225000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2255000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 25: write to 0x02000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2275000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x4000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2315000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 26: read 0x04000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2315000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x4000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2335000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2345000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 26: write to 0x04000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2365000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x8000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2395000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x8000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2415000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 27: read 0x08000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2435000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2465000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 27: write to 0x08000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2485000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x10000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2515000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x10000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2525000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 28: read 0x10000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_sequence.sv(381) @ 2545000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 28: write to 0x10000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(75) @ 2545000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_scoreboard.sv(51) @ 2565000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x20000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2605000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x20000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2625000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 29: read 0x20000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2645000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2665000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 29: write to 0x20000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(51) @ 2685000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x40000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2735000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x40000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2745000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 30: read 0x40000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_sequence.sv(381) @ 2765000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 30: write to 0x40000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_ERROR apb_scoreboard.sv(75) @ 2765000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_scoreboard.sv(51) @ 2785000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x80000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_sequence.sv(376) @ 2835000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 31: read 0x80000000 returned PSLVERR=0 data=0x3f21ffff, expected PSLVERR=1 data=0
+# UVM_ERROR apb_scoreboard.sv(51) @ 2835000: uvm_test_top.env.scb [SCB_ERR_MISMATCH] Addr 0x80000000: Expected PSLVERR=1, got 0
+# UVM_ERROR apb_scoreboard.sv(75) @ 2855000: uvm_test_top.env.scb [SCB_MISMATCH] Read Addr 0x00: Expected 0xc0de0000, got 0x3f21ffff
+# UVM_ERROR apb_sequence.sv(381) @ 2865000: uvm_test_top.env.agt.sqr@@seq [apb_addr_walk_seq] Bit 31: write to 0x80000000 changed register 0x00: got 0x3f21ffff, expected 0xc0de0000
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2865050: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO apb_scoreboard.sv(86) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(87) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]               APB SCOREBOARD SUMMARY              
+# UVM_INFO apb_scoreboard.sv(88) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_INFO apb_scoreboard.sv(89) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Total Writes Processed : 1
+# UVM_INFO apb_scoreboard.sv(90) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Total Reads Verified   : 27
+# UVM_INFO apb_scoreboard.sv(91) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Data Matches           : 4
+# UVM_INFO apb_scoreboard.sv(92) @ 2865050: uvm_test_top.env.scb [apb_scoreboard]   Data Mismatches        : 23
+# UVM_INFO apb_scoreboard.sv(93) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] ==================================================
+# UVM_ERROR apb_scoreboard.sv(96) @ 2865050: uvm_test_top.env.scb [apb_scoreboard] SCOREBOARD CHECK FAILED: 23 mismatches detected!
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   17
+# UVM_WARNING :    0
+# UVM_ERROR :  116
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCB_ERR_MISMATCH]    46
+# [SCB_MISMATCH]    23
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [apb_addr_walk_seq]    46
+# [apb_addr_walk_test]     2
+# [apb_agent]     1
+# [apb_driver]     1
+# [apb_scoreboard]     9
+# ** Note: $finish    : /mnt/faff1b38-15c0-4dbc-a705-c0f65b2438a1/toolz/Qsim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 2865050 ps  Iteration: 53  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 17:00:33 on Dec 08,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0

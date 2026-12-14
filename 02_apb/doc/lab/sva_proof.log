@@ -1,0 +1,20 @@
+SVA proof: each assertion in apb_sva.sv must fail on its own violation
+Run: 2026-12-02 18:12  tool: Questa Sim-64 vsim 2021.2_1 Simulator 2021.05 May 15 2021
+
+CASE     VERDICT      FAILED ASSERTIONS              NOTE
+----     -------      ------------------             ----
+control  PASS         none                           legal traffic, no assertion fires
+R1       PROVED       a_R1: 1                        only a_R1 fails
+R2       PROVED       a_R2: 1                        only a_R2 fails
+R3       PROVED       a_R3: 1                        only a_R3 fails
+R4       PROVED       a_R4: 1                        only a_R4 fails
+R5       PROVED       a_R5: 1                        only a_R5 fails
+R6       PROVED*      a_R1: 1 a_R6: 1                expected co-fire: a_R1 (rule cannot be broken alone)
+R7       PROVED       a_R7: 2                        only a_R7 fails
+R8       PROVED       a_R8: 1                        only a_R8 fails
+R9       PROVED       a_R9: 2                        only a_R9 fails
+R10      PROVED       a_R10: 3                       only a_R10 fails
+R11      PROVED       a_R11: 1                       only a_R11 fails
+R12      PROVED       a_R12: 1                       only a_R12 fails
+
+RESULT: all 12 assertions proved, control clean. PROVED* = documented co-fire.

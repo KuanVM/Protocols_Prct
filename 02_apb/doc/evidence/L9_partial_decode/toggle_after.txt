@@ -1,0 +1,27 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 17:13:11 on Dec 08,2026
+vcover report -details -toggle out/regress/merged.ucdb 
+Coverage Report by instance with details
+
+Coverage Report Toggles BY INSTANCES
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        224       222         2    99.10%
+
+================================Toggle Details================================
+
+Toggle Coverage for ALL instances --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                /tb_top/dut/PREADY           0           0        0.00 
+
+Total Node Count     =        112 
+Toggled Node Count   =        111 
+Untoggled Node Count =          1 
+
+Toggle Coverage      =      99.10% (222 of 224 bins)
+
+End time: 17:13:11 on Dec 08,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

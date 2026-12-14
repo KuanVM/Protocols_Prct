@@ -1,0 +1,21 @@
+== UVM report counts ==
+# UVM_INFO :   21
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+
+== Scoreboard summary ==
+Total Writes Processed : 96
+Total Reads Verified   : 104
+Data Matches           : 104
+Data Mismatches        : 0
+SCOREBOARD CHECK PASSED: Zero mismatches detected.
+
+== SVA failures (assertion: count) ==
+none
+
+== First 5 errors ==
+none
+
+== End of simulation ==
+#    Time: 6975050 ps  Iteration: 53  Instance: /tb_top

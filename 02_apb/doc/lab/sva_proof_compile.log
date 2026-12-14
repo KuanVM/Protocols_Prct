@@ -1,0 +1,10 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 18:12:06 on Dec 02,2026
+vlog -work work_sva_proof -sv -timescale 1ns/1ps apb_sva.sv apb_sva_proof_tb.sv 
+-- Compiling module apb_sva
+-- Compiling module tb_sva_proof
+
+Top level modules:
+	tb_sva_proof
+End time: 18:12:06 on Dec 02,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

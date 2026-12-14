@@ -4,6 +4,19 @@
 !/README.md
 !/ARCHITECTURE.md
 !/00_uvm_fifo/
+!/02_apb/
+
+# APB: local notes, backups, ARM spec, drafts not yet reviewed
+/02_apb/_backup/
+/02_apb/doc/_archive/
+/02_apb/doc/img/
+/02_apb/doc/APB_Code_Review.md
+/02_apb/doc/APB_Review_2026-11-08.md
+/02_apb/doc/APB_Skeleton.md
+/02_apb/doc/APB_Theory.md
+/02_apb/doc/DUT_spec_v2.md
+/02_apb/doc/*.pdf
+/02_apb/tb/report.txt
 
 # Simulator output
 work/
@@ -26,6 +39,8 @@ tcl_stacktrace.txt
 
 # Keep the published sample log
 !00_uvm_fifo/doc/results/*.txt
+!/02_apb/doc/evidence/**/*.log
+!/02_apb/doc/lab/*.log
 
 # Python
 __pycache__/
